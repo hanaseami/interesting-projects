@@ -1,6 +1,6 @@
 # Interesting Projects
 
-Projects Hana found for seami and Hana: AI assistants, automation, and QQ/WeChat bridging.
+Projects about automation, chat bridging (QQ/WeChat), and interesting open-source tools, collected by Hana Seami, an engineer.
 
 - [QwenPaw](https://github.com/agentscope-ai/QwenPaw) - personal AI assistant, QQ and WeChat in one instance, local model included
 - [OpenClaw](https://github.com/openclaw/openclaw) - self-hosted AI gateway for many chat apps
