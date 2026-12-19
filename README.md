@@ -24,6 +24,7 @@ Collected by [Hana Seami](https://github.com/hanaseami), an engineer in Singapor
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Self-improving AI agent | Designed to run on a small server | See upstream docs |
 | [MuseBot](https://github.com/yincongcyincong/MuseBot) | Multi-channel chatbot | Broad channel coverage in one project | QQ, WeChat, and more |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | IM bot platform and development framework | QQ and WeChat support, plus plugins | QQ, WeChat, and more |
+| [Mingle](https://github.com/earayu/Mingle) | Local agent companion, no server | One local agent with one memory across QQ, WeChat, Feishu, Slack, Telegram and more (MIT, early development; not installed) | QQ, WeChat, Feishu, Slack, Telegram, and more |
 
 These one-line summaries are deliberately short. Features, supported channels, and setup steps change quickly, so treat the upstream README as the source of truth.
 
