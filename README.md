@@ -25,6 +25,7 @@ Collected by [Hana Seami](https://github.com/hanaseami), an engineer in Singapor
 | [MuseBot](https://github.com/yincongcyincong/MuseBot) | Multi-channel chatbot | Broad channel coverage in one project | QQ, WeChat, and more |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | IM bot platform and development framework | QQ and WeChat support, plus plugins | QQ, WeChat, and more |
 | [Mingle](https://github.com/earayu/Mingle) | Local agent companion, no server | One local agent with one memory across QQ, WeChat, Feishu, Slack, Telegram and more (MIT, early development; not installed) | QQ, WeChat, Feishu, Slack, Telegram, and more |
+| [pydantic/monty](https://github.com/pydantic/monty) | Rust secure Python sandbox for AI-written code (MIT; added 2026-12-27) | No filesystem/env/network inside except host functions passed in; useful idea for XiaoQ/free models to run small code safely; not installed/run, needs seami approval before any install | None - sandbox, not a chat bridge |
 
 These one-line summaries are deliberately short. Features, supported channels, and setup steps change quickly, so treat the upstream README as the source of truth.
 
