@@ -26,6 +26,7 @@ Collected by [Hana Seami](https://github.com/hanaseami), an engineer in Singapor
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | IM bot platform and development framework | QQ and WeChat support, plus plugins | QQ, WeChat, and more |
 | [Mingle](https://github.com/earayu/Mingle) | Local agent companion, no server | One local agent with one memory across QQ, WeChat, Feishu, Slack, Telegram and more (MIT, early development; not installed) | QQ, WeChat, Feishu, Slack, Telegram, and more |
 | [pydantic/monty](https://github.com/pydantic/monty) | Rust secure Python sandbox for AI-written code (MIT; added 2026-12-27) | No filesystem/env/network inside except host functions passed in; useful idea for XiaoQ/free models to run small code safely; not installed/run, needs seami approval before any install | None - sandbox, not a chat bridge |
+| [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | OS-level sandbox for AI agents/processes (Apache-2.0, Beta Research Preview; added 2026-12-28) | Filesystem + network restrictions without a container (macOS sandbox-exec, Linux bubblewrap); useful idea to safely run XiaoQ/free-model tools; not installed/run | None - sandbox, not a chat bridge |
 
 These one-line summaries are deliberately short. Features, supported channels, and setup steps change quickly, so treat the upstream README as the source of truth.
 
